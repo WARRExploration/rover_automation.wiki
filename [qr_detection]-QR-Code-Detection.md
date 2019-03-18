@@ -1,4 +1,3 @@
-# QR Detection
 ## Setup
 1. Clone the repo
 2. Build and source and then use `rosdep install qr_detection` to install the necessary dependencies
