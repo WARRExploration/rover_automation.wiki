@@ -1,4 +1,4 @@
-## Home
+## [Home](https://github.com/WARRExploration/rover_automation/wiki)
 ## Localization
 ## Navigation
 ## Utility
